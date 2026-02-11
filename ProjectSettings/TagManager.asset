@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - enemigo
+  - suelo
+  - plataformas
+  - player
+  - ManaSprite
+  - HealthSprite
+  - muerte
+  - botequin
+  - bellota
+  - "zonaDa\xF1o"
+  - bala
+  - BellotaEspecial
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - suelo
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Fondo
+    uniqueID: 3096480069
+    locked: 0
+  - name: Background
+    uniqueID: 615177719
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Foregound
+    uniqueID: 2055608585
+    locked: 0
